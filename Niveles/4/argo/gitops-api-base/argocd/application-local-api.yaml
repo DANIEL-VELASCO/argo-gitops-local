@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<ORG_O_USUARIO>/<REPO>.git
+    repoURL: https://github.com/CristianDiazAlvarez/MLOPS_PUJ.git
     targetRevision: main
     path: Niveles/4/argo/gitops-api-base/manifests/api
   destination:

@@ -3,10 +3,8 @@ kind: Deployment
 metadata:
   name: simple-api
   namespace: mlops-api
-  labels:
-    app: simple-api
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: simple-api
@@ -17,8 +15,10 @@ spec:
     spec:
       containers:
         - name: simple-api
-          image: hashicorp/http-echo:1.0.0
-          args:
-            - "-text=hola desde argo cd"
+          image: mlops-fastapi:1.0
+          imagePullPolicy: Never
           ports:
-            - containerPort: 5678
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: simple-api-config

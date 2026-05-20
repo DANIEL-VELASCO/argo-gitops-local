@@ -4,10 +4,9 @@ metadata:
   name: simple-api
   namespace: mlops-api
 spec:
+  type: ClusterIP
   selector:
     app: simple-api
   ports:
     - port: 80
-      targetPort: 5678
-      protocol: TCP
-  type: ClusterIP
+      targetPort: 8000

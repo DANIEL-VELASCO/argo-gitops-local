@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: simple-api-config
+  namespace: mlops-api
+data:
+  APP_NAME: "api-fastapi-gitops"
+  APP_MESSAGE: "Hola desde una API propia en FastAPI desplegada con Argo CD"
+  APP_VERSION: "v1"
